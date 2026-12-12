@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+header ul li {
+    @apply px-2
+}
+.bg-primary{
+    background:#8e60c6;
+}
+.bg-secondary{
+    background: #c6a0f4;
+}
+.mobile-nav{
+    @apply fixed top-10 left-0 bg-gray-800 w-full h-1/4 
+
+}
+.mobile-nav li {
+    @apply w-full h-full text-center border-b-2
+}
+.but{
+    @apply bg-primary px-5 py-2 font-bold hover:border-2 rounded;
+}
+.button{
+    @apply bg-purple-800 px-5 py-2 font-bold border-2 rounded;
+}
+html{
+    scroll-behavior: smooth;
+}
